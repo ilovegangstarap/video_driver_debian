@@ -23,13 +23,17 @@ cd video_driver_debian/"flatpak goodies"
 ### 2. Install the 64-bit GL Extension
 Run the following command to install the standard 64-bit extension directly from the `repo_amd64` folder:
 ```bash
-flatpak install ./repo_amd64 org.freedesktop.Platform.GL.mesa-git
+flatpak install ./repo27_amd64 org.freedesktop.Platform.GL.mesa-git
+flatpak install ./repo26_amd64 org.freedesktop.Platform.GL.mesa-git
+flatpak install ./repo25_amd64 org.freedesktop.Platform.GL.mesa-git
 ```
 
 ### 3. Install the 32-bit GL32 Extension
 Run the following command to install the 32-bit compatibility extension directly from the `repo_i386` folder:
 ```bash
-flatpak install ./repo_i386 org.freedesktop.Platform.GL32.mesa-git
+flatpak install ./repo27_i386 org.freedesktop.Platform.GL32.mesa-git
+flatpak install ./repo26_i386 org.freedesktop.Platform.GL32.mesa-git
+flatpak install ./repo25_i386 org.freedesktop.Platform.GL32.mesa-git
 ```
 
 ---
