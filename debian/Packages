@@ -421,10 +421,10 @@ Installed-Size: 634
 Depends: libgbm1 (= 26.0.8-1), mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2 (>= 2.4.125-1), libexpat1 (>= 2.0.1), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
 Provides: libegl-vendor
 Filename: ./libegl-mesa0_26.0.8-1_amd64.deb
-Size: 129444
-MD5sum: 70eb87e96924245318c07f1638af8c61
-SHA1: b6259c582a87a2126d8c28ccb3f98190aaedaf79
-SHA256: 40f46655d5dedcdcd1298ddf8a49915af214984607f6bf30a16e8b3ea59091f4
+Size: 129472
+MD5sum: ee58a06a9e9e31f88e3381e5445d0320
+SHA1: 9832f990895dce235f9460f8e725349fa2ae0a17
+SHA256: 7de2ba31aaa64a342d90d91e0fe6a8d9c809f2a93c67ded34ce061ebc5079f20
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -442,13 +442,13 @@ Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 496
-Depends: libgbm1 (= 26.0.8-1), mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2 (>= 2.4.125-1), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
+Depends: libgbm1 (= 26.0.8-1), mesa-libgallium (= 26.0.8-1)
 Provides: libegl-vendor
 Filename: ./libegl-mesa0_26.0.8-1_i386.deb
-Size: 120372
-MD5sum: 9ec6ab5a9166037468dd2a2341863e2d
-SHA1: 07bb380a717fd273544708dcadb906a17e9e9d08
-SHA256: 896c945656befcf55f90081f2aee27b1d2e710c93b770239b2ddf4ac52f1b111
+Size: 120260
+MD5sum: 7091f3e66f1592ff75dac70920c07bb3
+SHA1: d71ca17082219f8a521a529c2918b4f916e7e08a
+SHA256: 6f5a8d60b944e6acf9bbe8025edeee3d5b4ce04c4a103dfba20d4030f930abb4
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -469,15 +469,15 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 81
 Depends: libegl-mesa0 (= 26.0.8-1)
 Filename: ./libegl-mesa0-dbgsym_26.0.8-1_amd64.deb
-Size: 16928
-MD5sum: 3f82ab29c47945f73e0a91ac94a477fc
-SHA1: 3daeee63da43dcc4a179abf9894e2b24470c548f
-SHA256: f1f8154e9dbc14a876b9517ebc98ba13ae76fea7a8adbaaef09d416ab3c0c454
+Size: 16888
+MD5sum: 9743393ea1f8a9d42eeeda734ea36b12
+SHA1: 515420f84f33d23f319232e28e1d6198e21d9da2
+SHA256: 110f5f683d63aae71351687f797d8b00b8638d209c4ed429760b5e3b2817e80c
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libegl-mesa0
-Build-Ids: 1fc6d5ca5ff71b04e1d756f0d8852856d90f3395
+Build-Ids: ac2218263c857f8c31ebf9c687d6f2ceb4fb0350
 
 Package: libegl-mesa0-dbgsym
 Source: mesa
@@ -606,10 +606,10 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 337
 Depends: mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2 (>= 2.4.125-1), libexpat1 (>= 2.0.1)
 Filename: ./libgbm1_26.0.8-1_amd64.deb
-Size: 60472
-MD5sum: 1bca36765ed2cdbd0fe0d1ba963ac97d
-SHA1: 1e1a038f8f4177a5bf5fedc51f4abd50b4d45b9f
-SHA256: 13f6310dea7cf313c159d2ff222d724d070abe35405f5dfca9b7fc3f3bb58901
+Size: 60308
+MD5sum: 193c89eb5325818c2b201b6ecc010c50
+SHA1: 7eab221d60e2ccd2a4113952864ab98663f22678
+SHA256: d144f5fd062e5eeeea2c27520aea32f878e6f9ed871105516ec3d6e460542a9c
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -626,12 +626,12 @@ Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 243
-Depends: mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2 (>= 2.4.125-1), libexpat1 (>= 2.0.1)
+Depends: mesa-libgallium (= 26.0.8-1)
 Filename: ./libgbm1_26.0.8-1_i386.deb
-Size: 52620
-MD5sum: 08386f6ea6e6ead40af56d7354f29c75
-SHA1: e196af7e9be3372c89c49b5ff7ddf88f32f9921b
-SHA256: 797fc0752c3be904679e6dc75d3ed2ba29cbe0753403ba83aca971f15dcfcfdf
+Size: 52588
+MD5sum: 61ad1928d6b1687ae94a20636013eeaa
+SHA1: 2c56a95668aa3e70e68f146a201d27cd099ef905
+SHA256: 774da9cb45a76bd4f651a7029b24755678cf635371057afeedea7cc1fff0731a
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -651,15 +651,15 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 36
 Depends: libgbm1 (= 26.0.8-1)
 Filename: ./libgbm1-dbgsym_26.0.8-1_amd64.deb
-Size: 6624
-MD5sum: fc0c2866e844f9eaca6707094f70fc30
-SHA1: 92f5915f4dc67a6042ed6282c6ab0936d9c67245
-SHA256: da542b53d286c230e81140a2c578aa89141d44eef4952efbf72a553a52fe1cf9
+Size: 6620
+MD5sum: 0261d9e2074d9dfbe4b94cb39a659df0
+SHA1: 741f7e61fbdefb9d4f99d03a79ae0c521278fe4b
+SHA256: 994490f4960fdd3d11ad2a61531dacc7b355d1015791458aa383ad8c28b16e1e
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libgbm1
-Build-Ids: 0b2c87c1460e3f9849c39459e7400f1ef9267004 bd1533e115755f6bb3043b21e96c21e9f8e0ed7b
+Build-Ids: b8f8621fd5975d4340bde68254309c6f30a83ad3 bb4124389163e8ccdcdcfb4835b7dc2d23199143
 
 Package: libgbm1-dbgsym
 Source: mesa
@@ -724,12 +724,12 @@ Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 212
-Depends: libgbm1 (= 26.0.8-1), libvulkan1, libc6 (>= 2.34), libgcc-s1 (>= 3.0)
+Depends: libgbm1 (= 26.0.8-1), libvulkan1
 Filename: ./libgl1-mesa-dri_26.0.8-1_i386.deb
-Size: 41080
-MD5sum: 9b2fdc002efb92f1dc308f1ca934e748
-SHA1: 59056759c28f5638dba6cdb4ab8d3a1876329650
-SHA256: eafffb97d5fb8062b5c287610c510f48768f4b97d42d9840a746b60f3327cb26
+Size: 41060
+MD5sum: dd2ba3ac85bf18d50c242a513e9a7f3e
+SHA1: 1eaabb4aa80acf537ddcf10b4485250e4e12c191
+SHA256: c8b7fadb06e378999fe72e111ff0cd7569fe9cff7d3241621dc49486455c1c01
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -753,10 +753,10 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 237
 Depends: libgbm1 (= 26.0.8-1), libvulkan1, libc6 (>= 2.34)
 Filename: ./libgl1-mesa-dri_26.0.8-1_amd64.deb
-Size: 42848
-MD5sum: 5d89651ed5ffb31188c908090f107e9f
-SHA1: 137db61e27a5fe77058ddd421fef291220fc8d4a
-SHA256: 93d589b2ca1f9e345bfb9d9faeff23bb231f7acd7d227fe4995b5343441eaac0
+Size: 42888
+MD5sum: b6ccfd8e51db085c5a6bc45505fb50b5
+SHA1: fe330d3658c4b8d51f1c45a1a8e6661760194574
+SHA256: 90521048a6819b3df69e53e48f66e41f7cbdde321727c7de1ba1f40d7a82265b
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -801,14 +801,14 @@ Installed-Size: 19
 Depends: libgl1-mesa-dri (= 26.0.8-1)
 Filename: ./libgl1-mesa-dri-dbgsym_26.0.8-1_amd64.deb
 Size: 3220
-MD5sum: c4624c35cb03bdf6e6f92ae7e4ecfa40
-SHA1: 4883e126ae80a78d2ecb180e127dbe4c11793577
-SHA256: f80a239268eb2df25f1af8426417da1568f86558c4d3599e5c6c05aeb889f90f
+MD5sum: 7def732ec2de7cad66a418898f8c06de
+SHA1: 451e520ef25efa4f47472b41976d96860bed9902
+SHA256: 2380f3fb951a95420f12baac112f2f7e964032e1c44ab0e972e9cec56a854db2
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libgl1-mesa-dri
-Build-Ids: 15852a662fafea6ab9f60909ebea703a1f693933
+Build-Ids: 59319963675dcc985096b2e50db5696b68682bb0
 
 Package: libgles2-mesa-dev
 Source: mesa
@@ -854,14 +854,14 @@ Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 489
-Depends: libgl1-mesa-dri, mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2 (>= 2.4.125-1), libexpat1 (>= 2.0.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxxf86vm1 (>= 1:1.1.4)
+Depends: libgl1-mesa-dri, mesa-libgallium (= 26.0.8-1)
 Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
 Provides: libglx-vendor
 Filename: ./libglx-mesa0_26.0.8-1_i386.deb
-Size: 109984
-MD5sum: 9cfadab37cee0e1a1ac47e5bb9f48ed9
-SHA1: 7cd772fddf25ae2642dbb4ec2b7036928f33edb2
-SHA256: 0966925147e18987b1ea8ced8016eab99e5793f2b1c874e29088b774b048ddc5
+Size: 109880
+MD5sum: 624f54f212d2eda6aeb542ff1b98ff87
+SHA1: 6d888d1e95967976781ccd01d4a21586a7bbd2ed
+SHA256: c736717c05274657d25a5d52dbb14780904500ee99f73b7412765cfc370d524c
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -891,10 +891,10 @@ Depends: libgl1-mesa-dri, mesa-libgallium (= 26.0.8-1), libc6 (>= 2.38), libdrm2
 Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
 Provides: libglx-vendor
 Filename: ./libglx-mesa0_26.0.8-1_amd64.deb
-Size: 118024
-MD5sum: 9b0d1b79b4b5d587c64f9508b4dba6d6
-SHA1: bf4c23a0e7bedfa561c3c723329b8ff0a992931d
-SHA256: 0244674537f403d01995b80f45ba72b2a5cad18746c8a011dec3b5455d554174
+Size: 118032
+MD5sum: f4c8f96480a98837c0e272768ba8f090
+SHA1: 6ea41df6da4f8b30921ee697470ce0d8a1946dd9
+SHA256: 063dad86455c25560a8a960a1c8a664cf6bd8a5694aa0f952bda2308afb8bf7a
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -942,47 +942,105 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 86
 Depends: libglx-mesa0 (= 26.0.8-1)
 Filename: ./libglx-mesa0-dbgsym_26.0.8-1_amd64.deb
-Size: 18284
-MD5sum: 71f27f1334c7123a92f0407c099b7f8d
-SHA1: 6a2e4f9bb532273d2dc44dd1fd0d11cb20ea7099
-SHA256: ad79f061147bb48b6b66a464fec2c4482bf11267bce56af48d9856048b187f5f
+Size: 18336
+MD5sum: ccb64d8e3a4c3306c25675c38c9df75d
+SHA1: 53983f1fb0a7a5b2059c7ecbb3ae003a9464c739
+SHA256: 83bd5df9ab9fc74db646d8d7c495fa9cd49f2fa5e22772817a27d89587d2acff
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libglx-mesa0
-Build-Ids: f1c83cd5e812708273ac47603d700766fe78223d
+Build-Ids: bf9dbcd73c4ab5bc4312310086fcce42c8863785
 
 Package: libllvmspirvlib-23-dev
-Version: 23.1.3+git20261126-1
-Architecture: amd64
-Maintainer: root@GROS-QLQC0RA9ET
-Installed-Size: 5304
-Depends: llvm-23-dev, spirv-headers, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libllvm23, libllvmspirvlib-23-dev, libstdc++6 (>= 11)
-Provides: libllvmspirvlib23, llvm-spirv-23
-Filename: ./libllvmspirvlib-23-dev_23.1.3+git20261126-1_amd64.deb
-Size: 942544
-MD5sum: a14169436511ddb8fefe09caae5ee657
-SHA1: e25981311d4e60832d49dc6584c28670b6b6216c
-SHA256: d58921959e7bf9341d23a1303ac4e9197e49e236b891b938066eee757633ecad
-Section: checkinstall
-Priority: extra
-Description: Package created with checkinstall 1.8.3
-
-Package: libllvmspirvlib-23-dev
-Version: 23.1.3+git20261126-1
+Version: 23.1.4-1
 Architecture: i386
-Maintainer: root@GROS-QLQC0RA9ET
-Installed-Size: 5068
-Provides: libllvmspirvlib23
-Filename: ./libllvmspirvlib-23-dev_23.1.3+git20261126-1_i386.deb
-Size: 970252
-MD5sum: d09c03c55b6575b975cd09b980153e33
-SHA1: ec9034bb22b5733cdd7c0ef88dee97a2557ce3cc
-SHA256: 1a1a22b8a9be247d7690a4b28ab1eb740a440eeb72e9de31986344a1005545ea
-Section: checkinstall
-Priority: extra
+Maintainer: Local Builder <root@localhost>
+Depends: libllvmspirvlib23.1 (= 23.1.4-1)
+Filename: ./libllvmspirvlib-23-dev_23.1.4-1_i386.deb
+Size: 8200
+MD5sum: f396225d44d41c15316a25a3441bde95
+SHA1: acc725c18462e76ee3fe47fba95579879603d711
+SHA256: 24d4ac7032ec5064ac9c8d45e6375b459f537b81d1df57dcfcc860db1e358e16
+Section: libdevel
+Priority: optional
 Multi-Arch: same
-Description: Package created with checkinstall 1.8.3
+Description: bi-directional translator for LLVM/SPIRV -- development files
+
+Package: libllvmspirvlib-23-dev
+Version: 23.1.4-1
+Architecture: amd64
+Maintainer: Local Builder <root@localhost>
+Depends: libllvmspirvlib23.1 (= 23.1.4-1)
+Filename: ./libllvmspirvlib-23-dev_23.1.4-1_amd64.deb
+Size: 8212
+MD5sum: fb2be89dffa6f32d0f0dc68ddb4acab4
+SHA1: e17cdd5128d36c9a7ecac6f13a90e486c100f69f
+SHA256: 841267b058961132abcca1ebb1b9abcc49be0ba7900eede0445beb67007f504b
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Description: bi-directional translator for LLVM/SPIRV -- development files
+
+Package: libllvmspirvlib23.1
+Version: 23.1.4-1
+Architecture: amd64
+Maintainer: Local Builder <root@localhost>
+Depends: libllvm23, libc6, libgcc-s1, libstdc++6
+Filename: ./libllvmspirvlib23.1_23.1.4-1_amd64.deb
+Size: 1173532
+MD5sum: 542d616d9b8c64168917cebb390250b1
+SHA1: 2a6c41983a5f67c00bdef8dba07ce635f4bc562e
+SHA256: 639297296cfc7d9a5f24b23939f20e6d1ab5a156c932f962b32adac1a8cdfb65
+Section: libs
+Priority: optional
+Multi-Arch: same
+Description: bi-directional translator for LLVM/SPIRV -- shared library
+
+Package: libllvmspirvlib23.1
+Version: 23.1.4-1
+Architecture: i386
+Maintainer: Local Builder <root@localhost>
+Depends: libc6, libgcc-s1, libstdc++6
+Filename: ./libllvmspirvlib23.1_23.1.4-1_i386.deb
+Size: 1224248
+MD5sum: 34bd6cc820c58eca40b468a9bfa93d9b
+SHA1: 5ec077e871dbd36d6b968a7c54bbcd56cabfcc67
+SHA256: 5729a76eeecb62e6e6923f2b20bf2c1bfe43431860c4d40906727f3c3ae245b1
+Section: libs
+Priority: optional
+Multi-Arch: same
+Description: bi-directional translator for LLVM/SPIRV -- shared library
+
+Package: llvm-spirv-23
+Version: 23.1.4-1
+Architecture: amd64
+Maintainer: Local Builder <root@localhost>
+Depends: libllvm23, libllvmspirvlib23.1 (= 23.1.4-1), libc6, libstdc++6
+Filename: ./llvm-spirv-23_23.1.4-1_amd64.deb
+Size: 48696
+MD5sum: 60ed784382b5ad66e88dd5cf82541813
+SHA1: acfc079ccc282dd4dbfe4cb0a36e39a1407c8e94
+SHA256: a4c9ce8f6b66f8d0572d65feacc59e03feb9b1e633aa092ed28b217f1ed8fc77
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Description: bi-directional translator for LLVM/SPIRV
+
+Package: llvm-spirv-23
+Version: 23.1.4-1
+Architecture: i386
+Maintainer: Local Builder <root@localhost>
+Depends: libllvmspirvlib23.1 (= 23.1.4-1), libc6, libstdc++6
+Filename: ./llvm-spirv-23_23.1.4-1_i386.deb
+Size: 48756
+MD5sum: 6f93be181d8656c59b1be8015fb2ecc4
+SHA1: f03d125085603e1431c1440395f4f74faada8773
+SHA256: 608222e58a351b56c45e66d082a8e6879c98296d2c7d166416ef1d3aeca6a2e5
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Description: bi-directional translator for LLVM/SPIRV
 
 Package: mesa-common-dev
 Source: mesa
@@ -1036,12 +1094,11 @@ Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 419
-Depends: libc6 (>= 2.42), libgcc-s1 (>= 4.2)
 Filename: ./mesa-drm-shim_26.0.8-1_i386.deb
-Size: 75588
-MD5sum: 79a99800b627e17edb19df3a7353c307
-SHA1: 9ed5fa5f7b2e6a73091f66c3368439fd2e89d873
-SHA256: 17d7b215fbc1d4e375c8a01f95a524d1e9e6b5af1a8b67a501a58f919dcecea3
+Size: 75552
+MD5sum: edaffd0eeabd735290ae66b4dbebc1b6
+SHA1: 92c5e4094f2e1a1eab983ddb8f9935e4005131f3
+SHA256: fa50853b933b630cddfeb622078d8a7b5eb433c3f9608c9ad529f0a7d384d3e6
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1058,10 +1115,10 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 464
 Depends: libc6 (>= 2.42)
 Filename: ./mesa-drm-shim_26.0.8-1_amd64.deb
-Size: 73832
-MD5sum: af2b0ce57b0349f1db85b6b00ee45349
-SHA1: 4903ae116ca66a2c96ed1a09c837c09f113313e6
-SHA256: baed237deec031b731eb6310c214b6dd2e7e27b069cece9b04e56210a5e9ed90
+Size: 74176
+MD5sum: 61c12e4bd4919ee24aa2e1b3b2f4a33e
+SHA1: b8d3af96aec0051600026feedeae235435edae9f
+SHA256: dceb2cf70007166406d561276031d79a1aebce3273352c00b3269c7b1aaea823
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1098,32 +1155,31 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 89
 Depends: mesa-drm-shim (= 26.0.8-1)
 Filename: ./mesa-drm-shim-dbgsym_26.0.8-1_amd64.deb
-Size: 14200
-MD5sum: f0589052f6a4b468592877a3e1cb05d7
-SHA1: 5aa4157681643756092596909d44e852bad91bdb
-SHA256: 18cb4b0d0d17e4835eb4766ac32c3f38be428d36cca7585c42185b5d3f85dd65
+Size: 14280
+MD5sum: 98123cd32439b8e2fa805f27c5c6370b
+SHA1: d3588fe95b8485c66b4fd7181000f47a156f8eba
+SHA256: de528a8147f1d45a591e253c17c4a43dc1ef75d385b16e0cc4fd36bd85d85251
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-drm-shim
-Build-Ids: 3a0ff3cecca8a4358f36752cb6ae2d776ec489d1 f2eddb71e0886567fa1e8465ec813a8a8602ab67
+Build-Ids: 92a4e767b78c4d6f50d8ffed0916dfb27396e230 c102da47393f4f8aa718c42849271d7c2b55450e
 
 Package: mesa-libgallium
 Source: mesa
 Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 31508
-Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm22 (>= 1:22.1.0), libsensors5 (>= 1:3.5.0), libstdc++6 (>= 12), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Installed-Size: 31520
 Enhances: libva2
 Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
 Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
 Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
 Filename: ./mesa-libgallium_26.0.8-1_i386.deb
-Size: 4720248
-MD5sum: 853eaabc49a44e576219fd482a01713d
-SHA1: 51bfbbdb129c95bee92462d1a60a22398e87618b
-SHA256: f49fc92a38989d1a922a72b5c20a79f80a0dce84bd070969c003255cd35c2da3
+Size: 4720228
+MD5sum: 2b035a09950731c4635911e46bdb9504
+SHA1: 7656ca01b0de4dfc4b118e47dd7d866439af66d3
+SHA256: 1a155791f1debbf5a6bf7fe1cb0b1e13a274cee91f49bec5a5665dde9f56b5e0
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1138,17 +1194,17 @@ Source: mesa
 Version: 26.0.8-1
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 33170
+Installed-Size: 33182
 Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm23, libsensors5 (>= 1:3.5.0), libstdc++6 (>= 12), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
 Enhances: libva2
 Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
 Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
 Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
 Filename: ./mesa-libgallium_26.0.8-1_amd64.deb
-Size: 4559844
-MD5sum: a2ff30f81221092e83db97e414333a7f
-SHA1: 328cc4dbc8d1ad52ccdaf3b76d57b60b940b3add
-SHA256: aa7b988546fe5ccd9fb33079a5b6b3320013fba3534bd56528a914465d842014
+Size: 4559780
+MD5sum: 0bb12512ca62340ae4988ac41a0e6c37
+SHA1: 652a95f016fafb4e36d40eecf7fec53e2fa325bf
+SHA256: 68e9723bf00618b5548477cdba40f8243d233cb10eb68e27c0fd2576b282eb57
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1167,15 +1223,15 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 4229
 Depends: mesa-libgallium (= 26.0.8-1)
 Filename: ./mesa-libgallium-dbgsym_26.0.8-1_amd64.deb
-Size: 651036
-MD5sum: f65ffc25902f20f51facc5766b823335
-SHA1: b5a7baf2ccd917f4cfeb3520c4ee82e17c0b6181
-SHA256: 120f1fe6210f45c70847df0d58b8812bda741637369dfeb6cbbba45d6c52133a
+Size: 651148
+MD5sum: 1bdf4eb3db840de0bad977c6a98e3eae
+SHA1: cfccc5d22744bb3399113b2d425fa555d98bd9be
+SHA256: 3301ae5234898ea1f64599a5dc848fe089083a36ca0235875e4ab0b998051784
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-libgallium
-Build-Ids: 488e8187c2769563c631f32cea00974bd2737502
+Build-Ids: 26e64d987a0037b8dd442faae9be15ee987aceb0
 
 Package: mesa-libgallium-dbgsym
 Source: mesa
@@ -1183,32 +1239,32 @@ Version: 26.0.8-1
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 3678
+Installed-Size: 3672
 Depends: mesa-libgallium (= 26.0.8-1)
 Filename: ./mesa-libgallium-dbgsym_26.0.8-1_i386.deb
-Size: 649716
-MD5sum: b2c2177ea227a50584d5049e7d8106e8
-SHA1: 6c8b7ee8ee4097ec6c5338575f392fc0ad9daf3b
-SHA256: addab1628739b2b7c192b346bf94c5ab09a58d00428bee3b0a200cad5eedc3b7
+Size: 640068
+MD5sum: 41179d9c7fac22cefbd69c996697f019
+SHA1: ad0105801f0100903eda327fe2fb39232d6c8906
+SHA256: 3ec5875d926de1ab50eb9db5bb456190a1ce73e9bf457fa3b8bc258319eff716
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-libgallium
-Build-Ids: 755ff10abae5da3d99aa430fd15008e60780eef4
+Build-Ids: 5302e36af4d667bc45ffe776857f00850142fc23
 
 Package: mesa-opencl-icd
 Source: mesa
 Version: 26.0.8-1
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 30182
+Installed-Size: 30094
 Depends: libclc-23, ocl-icd-libopencl1 | libopencl1, libc6 (>= 2.42), libclang-cpp23 (>= 1:23.1.7~++20261120053652+f51e6963e4ed), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm23, libllvmspirvlib-23-dev, libstdc++6 (>= 12), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
 Provides: opencl-icd
 Filename: ./mesa-opencl-icd_26.0.8-1_amd64.deb
-Size: 4754364
-MD5sum: 311bfda9150b8cff9b454bf14e069470
-SHA1: c1da3dd7e9900ef8d10e749286d37f8e3e16695b
-SHA256: 45bdfbf0614d6cdf70c5c7364ef59283f97d307ab32b488507c85e21cb1619c8
+Size: 4738524
+MD5sum: f8979cc461861dda66858710bf79dedc
+SHA1: aa82dc7fdd71815dccfe756743988768bd9f4ea9
+SHA256: 57944d9b04933ebda633640f9f6ef99b2b71727a260826e5ffa35efe83597dbb
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1224,14 +1280,14 @@ Source: mesa
 Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 30224
-Depends: libclc-23, ocl-icd-libopencl1 | libopencl1, libc6 (>= 2.42), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm22 (>= 1:22.1.0), libllvmspirvlib-23-dev, libstdc++6 (>= 12), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Installed-Size: 30120
+Depends: libclc-23, ocl-icd-libopencl1 | libopencl1
 Provides: opencl-icd
 Filename: ./mesa-opencl-icd_26.0.8-1_i386.deb
-Size: 5107016
-MD5sum: 0050aaa1fe8ab0cfacf4fd5e54da8d0f
-SHA1: e24dd815b0be5fbc88004c03ad41fc081ebcb2ce
-SHA256: 16e5eb168843d091beb127f26e78fe82bc5452446899a7519fa5bd67b434191a
+Size: 5084048
+MD5sum: 8a68b0d9175a71f95ebfead3dceea060
+SHA1: 48b963764dfaeee68cd5e8ecc77dd6470d005f87
+SHA256: 604856eb5f24784e52370309274ec22b9730488a90cfd17c050f1e4f7924c45e
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1248,18 +1304,18 @@ Version: 26.0.8-1
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 7621
+Installed-Size: 6422
 Depends: mesa-opencl-icd (= 26.0.8-1)
 Filename: ./mesa-opencl-icd-dbgsym_26.0.8-1_i386.deb
-Size: 2870076
-MD5sum: ce1988c513cb5324e156df6056a40847
-SHA1: e02c9416d4cdd58d93dc3b4b02d8505cc058d106
-SHA256: 13ec6a2c5bc8d39e6165f7c8abc11888c49278fba8596b66c5f7e6992bc6bcd6
+Size: 1672788
+MD5sum: 33bb18e6482e0d2ab5ac7f877307d100
+SHA1: eadf68acec3aea7bf35eafa7aaa24992ba4dc89a
+SHA256: 5bfa20f07abf9f536bcf43bdadbaf023dc8a9f38b932887332418e36e6af1d18
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-opencl-icd
-Build-Ids: 53f7fb6cae7a259054febf04e399e12c109c113d
+Build-Ids: 6fd08a4e9e7de77f039136f83e3cfb0b5f47deec
 
 Package: mesa-opencl-icd-dbgsym
 Source: mesa
@@ -1267,32 +1323,32 @@ Version: 26.0.8-1
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 8157
+Installed-Size: 6889
 Depends: mesa-opencl-icd (= 26.0.8-1)
 Filename: ./mesa-opencl-icd-dbgsym_26.0.8-1_amd64.deb
-Size: 2916432
-MD5sum: 0cb445aa998912cc90b7176a02b29efc
-SHA1: 412f39c059e0f840b93c83d187bb5950568c21fc
-SHA256: d107f035ed5a8db3434c3d5535ee7748cc31aac5285558bcba86aa2be068ead5
+Size: 1649984
+MD5sum: d53c80f72c34823f8c290415187e227f
+SHA1: 31e8d26361c061cd072bc8cecdadbdd502b1e769
+SHA256: 8a08921634dc15f784c3f37b1ecfff98597dd4d1ee1e2b6065a5ae7c622865ef
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-opencl-icd
-Build-Ids: 8319e502e4bbba52e3e495f0635fc545152e1c1f
+Build-Ids: 8ee4bdc674ae117cab10c6708af4d664ec4acbbc
 
 Package: mesa-vulkan-drivers
 Source: mesa
 Version: 26.0.8-1
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 23642
+Installed-Size: 23650
 Depends: libvulkan1, libc6 (>= 2.43), libdisplay-info3 (>= 0.3.0), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm23, libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 12), libudev1 (>= 183), libwayland-client0 (>= 1.24.0), libx11-xcb1, libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.13), libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
 Provides: vulkan-icd
 Filename: ./mesa-vulkan-drivers_26.0.8-1_amd64.deb
-Size: 3205832
-MD5sum: 6a5533c82874e3e0afcf03fc94d80f61
-SHA1: 8ca18f6a3d0df99f8f0e5ff9cbc4f6eb98d0f710
-SHA256: 97dc7b1002837fd230c502f7ee2e842d41bb8935a177d45fa0789ff15b29a0a5
+Size: 3206796
+MD5sum: 9c24322a61649159d96b4b2251afdc46
+SHA1: 0359d7ac7817ae040c30b45350864f14ea3dd25a
+SHA256: 376c10af8641c942f48cc7fffe96b912170246fcfb4794277d3b5b09410e6202
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1306,14 +1362,14 @@ Source: mesa
 Version: 26.0.8-1
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 22806
-Depends: libvulkan1, libc6 (>= 2.43), libdisplay-info3 (>= 0.3.0), libdrm-amdgpu1 (>= 2.4.125-1), libdrm2 (>= 2.4.125-1), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm22 (>= 1:22.1.0), libstdc++6 (>= 12), libudev1 (>= 183), libwayland-client0 (>= 1.24.0), libx11-xcb1, libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.13), libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Installed-Size: 22810
+Depends: libvulkan1
 Provides: vulkan-icd
 Filename: ./mesa-vulkan-drivers_26.0.8-1_i386.deb
-Size: 3379432
-MD5sum: 8a750f55423936a40d26966ea5b90c0a
-SHA1: a950f53a5aad1a5a9a97cb6c9e4c1d2238aa7bf0
-SHA256: f72e8aaea7f8d8bbfe80a6162aa133d6aabed070170e09768d88716f15b2ed42
+Size: 3380292
+MD5sum: 2eec70fd99f249c4264e206c0d6ad434
+SHA1: 744e68e22de955b4b999add05c91ebba40768c4b
+SHA256: 548f70b1def29306682b49d796d7ba4e9055f883b98ff8ab24c272a8c87627c4
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -1328,18 +1384,18 @@ Version: 26.0.8-1
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 2843
+Installed-Size: 2839
 Depends: mesa-vulkan-drivers (= 26.0.8-1)
 Filename: ./mesa-vulkan-drivers-dbgsym_26.0.8-1_i386.deb
-Size: 456720
-MD5sum: 7a771bf73fe4f2028febac5923350f95
-SHA1: 7041168e26ba130166d3081f89dc672e3553ca5c
-SHA256: 5c7496136cabd012acfde598fd3791c9870407866b24d1f2799db7930cd49854
+Size: 456460
+MD5sum: 8b80274f44ff077b812b4a860cbe1f16
+SHA1: 65b498d06e3944e6afbb42a6f42378548d32bce2
+SHA256: cd2a1110ad34d7303ee2a6e58cf1507c59f903e781a1ba70fb479d50cdecb19e
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-vulkan-drivers
-Build-Ids: 65882584d308620c1bbd2ad2ead83fa9f970b6c9 75896d7a56f0ddfed7b3f259707804c635a69547 961370eda7db8a143a0215a1067ea19e394609d4 99bba4e01fa83204f3c73f81f1211d746fddf7c0 ebda9881cb97cf1b7f8cb00ce3b4b145456dd18e
+Build-Ids: 65882584d308620c1bbd2ad2ead83fa9f970b6c9 75896d7a56f0ddfed7b3f259707804c635a69547 961370eda7db8a143a0215a1067ea19e394609d4 ebda9881cb97cf1b7f8cb00ce3b4b145456dd18e f6f8a9f2b0ec022c3f6196ac709cb153e914479d
 
 Package: mesa-vulkan-drivers-dbgsym
 Source: mesa
@@ -1347,16 +1403,16 @@ Version: 26.0.8-1
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 3261
+Installed-Size: 3262
 Depends: mesa-vulkan-drivers (= 26.0.8-1)
 Filename: ./mesa-vulkan-drivers-dbgsym_26.0.8-1_amd64.deb
-Size: 463832
-MD5sum: a1df8173345b120710d7a918e058e892
-SHA1: 01c32d12e97423971adf9c81bb7d070645d45ccd
-SHA256: 7afcd16f820185b31f6b6c412cfd455e37293430fe3710c73dd7565e39247fd3
+Size: 462856
+MD5sum: 9ad26e8883e02ed80d6d039a6b0e5500
+SHA1: e29570674042ac65f1299328ea93fc41b5f79387
+SHA256: bf3d3ddbfe415890c969cdb97a6ecc86f925c84a4b5ed0e6347eea309935f120
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for mesa-vulkan-drivers
-Build-Ids: 0f63626d390dbaa1f45f524c14fc11948e9bebe7 1f4b8e59fc9ff9115f57b8c6d28243bf362c2940 21f124eba4b10a57fa03d137885f74085f7481bf 9966489b549274a214efb5e1922051d2185c4bff e92d97218a5e1b68a1c371b6df5bd8cf502cb4dd
+Build-Ids: 0f0eea80314414a087eee12c6a2816f29a6a31fe 1879a062b4ed66f58b4d56ed2198c4746a100658 54d9864f3a77491457802f896b07d18b0bf217e8 74dc8e12a3435b56a6ce2f077d4b2bd117d4e6f3 a8d36aacc526fb2713640a2febc2d7e3bf15455b
 
