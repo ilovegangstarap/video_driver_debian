@@ -1,15 +1,15 @@
 Package: libdrm-amdgpu1
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 78
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
-Filename: ./libdrm-amdgpu1_2.4.134-3_i386.deb
-Size: 22616
-MD5sum: 124f8d416b3a79776841eb62d6737061
-SHA1: 47176cf3da0c00877084b82af4e1e83c7d8a3a26
-SHA256: a71bb4bdc006331b0fdf2a32c046706a500e66ff00ca0632ed2c615c5d82f4eb
+Filename: ./libdrm-amdgpu1_2.4.134-4_i386.deb
+Size: 22664
+MD5sum: fd8914e5c12c8332a4b5ecb0080dafd1
+SHA1: f07ee83de8580216beb3ad0dfd0ce7f38e20f586
+SHA256: d2e749ae03528f4423e22dfd883a0c5d5ece1d13c17013a2f1df9c397ee535d8
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -23,16 +23,16 @@ Description: Userspace interface to amdgpu-specific kernel DRM services -- runti
 
 Package: libdrm-amdgpu1
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 79
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
-Filename: ./libdrm-amdgpu1_2.4.134-3_amd64.deb
-Size: 21396
-MD5sum: e1ffd00b8e12048deac28597f9adc92f
-SHA1: 2cce392972a2ceb50cd3d4263512a930cd7d86af
-SHA256: 2aa304a3f76faa3e20a30ae49ca8ebe7099a263d540a12262ca5bdd4c7c772d5
+Filename: ./libdrm-amdgpu1_2.4.134-4_amd64.deb
+Size: 21476
+MD5sum: 88f3483ba1cb3c21dd9214c898a94559
+SHA1: 5a7c84cd1070565f119accf5d70efaf3e1ab3334
+SHA256: 55ab8250bcf6a6ec0b9eb9483ac525da789e4ceca7a0992d5bdab1139dd25053
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -46,53 +46,53 @@ Description: Userspace interface to amdgpu-specific kernel DRM services -- runti
 
 Package: libdrm-amdgpu1-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 24
+Depends: libdrm-amdgpu1 (= 2.4.134-4)
+Filename: ./libdrm-amdgpu1-dbgsym_2.4.134-4_amd64.deb
+Size: 4424
+MD5sum: 7fc6fbf82685b176e552e3ac51e474a6
+SHA1: 9ad4b83bc855b3adb69c44baed15c1d98c051870
+SHA256: 6f3ec072ebfbe692c14acca26cebf60a19aaaf12ffc5fa0efc267de048d3ac7b
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libdrm-amdgpu1
+Build-Ids: e7d22c0f72edb3170853b79978071f72bbb3819f
+
+Package: libdrm-amdgpu1-dbgsym
+Source: libdrm
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 21
-Depends: libdrm-amdgpu1 (= 2.4.134-3)
-Filename: ./libdrm-amdgpu1-dbgsym_2.4.134-3_i386.deb
-Size: 4480
-MD5sum: 11fa7fae73b80835cf01c318a7e6eab4
-SHA1: bd3e13da55a7126554c87d7c9abc4efe6eb375f4
-SHA256: 8a80df2255c19212d5fcb50fac496cda11e9be8f101a932e05db97ebdc0dafaf
+Depends: libdrm-amdgpu1 (= 2.4.134-4)
+Filename: ./libdrm-amdgpu1-dbgsym_2.4.134-4_i386.deb
+Size: 4484
+MD5sum: 66bcc33225ab716c19e74f563d677e8d
+SHA1: 7b1d57a09d753da37db079a6312ec40039c3489d
+SHA256: ff8f5eaab4f33e4afcf3f9fb8f570a1fe31a03b206a8db83bc6cc8d60f2cae8e
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libdrm-amdgpu1
 Build-Ids: 14c8be2cd7231c83b2dbfdc151abd502440a1b84
 
-Package: libdrm-amdgpu1-dbgsym
-Source: libdrm
-Version: 2.4.134-3
-Auto-Built-Package: debug-symbols
-Architecture: amd64
-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 26
-Depends: libdrm-amdgpu1 (= 2.4.134-3)
-Filename: ./libdrm-amdgpu1-dbgsym_2.4.134-3_amd64.deb
-Size: 4432
-MD5sum: 3a1e2caea72b3101ffba978b6641826e
-SHA1: 12d5d7f9e7fffb17dfd496dbfaa28651e7a1dbd5
-SHA256: 771f68af431f9946c9a70f5d61d8d08746c16b61fb33c390b2578a5c8b4c3e34
-Section: debug
-Priority: optional
-Multi-Arch: same
-Description: debug symbols for libdrm-amdgpu1
-Build-Ids: 524db199959154c18724b7eceb5c4b25f95c16fa
-
 Package: libdrm-common
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: all
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 41
-Filename: ./libdrm-common_2.4.134-3_all.deb
-Size: 7848
-MD5sum: efaf0f92eb45428c8dc2084003e2d0a6
-SHA1: 5abcef3eea3671365d95b57bc87851e6880f4481
-SHA256: 072c2d0ebb62d750ac6dd51ab6785b024c7e4aae3ef38e7314bcfaf7f50af539
+Filename: ./libdrm-common_2.4.134-4_all.deb
+Size: 7904
+MD5sum: 59fb7dc1b4d0ba97ee4fd91574941c0a
+SHA1: 130cd25f37b6b0b7969e8929d60d4f2ee164668f
+SHA256: 8a19d831629682c3f08cbbf4e34b416cfc75b95aa889fd0ad0135c0e5dd1bdd8
 Section: libs
 Priority: optional
 Multi-Arch: foreign
@@ -108,16 +108,16 @@ Description: Userspace interface to kernel DRM services -- common files
 
 Package: libdrm-dev
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 980
-Depends: libdrm2 (= 2.4.134-3), libdrm-radeon1 (= 2.4.134-3), libdrm-amdgpu1 (= 2.4.134-3), libpciaccess-dev
-Filename: ./libdrm-dev_2.4.134-3_amd64.deb
-Size: 204064
-MD5sum: 112b2f15cb2adcebb7cc64edf5b29c5c
-SHA1: 0c7afc4de16e1bccce1eb89941febb9520e94e9a
-SHA256: c874200d367b60de8bc2f9297475c11a7180bd50a5b042cdbd14f345b51dff72
+Depends: libdrm2 (= 2.4.134-4), libdrm-radeon1 (= 2.4.134-4), libdrm-amdgpu1 (= 2.4.134-4), libpciaccess-dev
+Filename: ./libdrm-dev_2.4.134-4_amd64.deb
+Size: 204092
+MD5sum: be23e5ad5a76e79a55ebc5a994e7f7e7
+SHA1: f2dc6bbbaaa0f88e7bba3e710658882a0e8eb454
+SHA256: 3a63f01f2822113a627c963ce22f958884694b384aaf39ef50e79178c002d8ff
 Section: libdevel
 Priority: optional
 Multi-Arch: same
@@ -133,16 +133,16 @@ Description: Userspace interface to kernel DRM services -- development files
 
 Package: libdrm-dev
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 945
-Depends: libdrm2 (= 2.4.134-3), libdrm-radeon1 (= 2.4.134-3), libdrm-amdgpu1 (= 2.4.134-3), libpciaccess-dev
-Filename: ./libdrm-dev_2.4.134-3_i386.deb
-Size: 206596
-MD5sum: c6ca18b4b7e664d04a1b5db9fdfaf943
-SHA1: cee19d139bf2755e913356b2979b81c84a5e091b
-SHA256: 06812b40831825077ce79ab6546fcf059ab4109e06db3ff8ec38cec391dddfc5
+Depends: libdrm2 (= 2.4.134-4), libdrm-radeon1 (= 2.4.134-4), libdrm-amdgpu1 (= 2.4.134-4), libpciaccess-dev
+Filename: ./libdrm-dev_2.4.134-4_i386.deb
+Size: 206612
+MD5sum: e2150107d17c52103f4e52145d9d05dd
+SHA1: 0eb468cf81ddfaeec79e4f0a08020c70ab5e83f8
+SHA256: 918366e99c179d2f380f39202176f1aed880a33a5496ea4c3e0a3206aa49936d
 Section: libdevel
 Priority: optional
 Multi-Arch: same
@@ -158,16 +158,16 @@ Description: Userspace interface to kernel DRM services -- development files
 
 Package: libdrm-radeon1
 Source: libdrm
-Version: 2.4.134-3
-Architecture: amd64
+Version: 2.4.134-4
+Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 89
-Depends: libc6 (>= 2.2.5), libdrm2 (>= 2.4.108)
-Filename: ./libdrm-radeon1_2.4.134-3_amd64.deb
-Size: 20604
-MD5sum: 3150061d1a5d93d3e9f23895e1b8363d
-SHA1: 448120d49d1f1e732bc144030f858be1bee564b7
-SHA256: 19b3e7baef935afc9d1bf65be332a19d2a610d364825d75863ef995815f306e1
+Installed-Size: 84
+Depends: libc6 (>= 2.1.3), libdrm2 (>= 2.4.108)
+Filename: ./libdrm-radeon1_2.4.134-4_i386.deb
+Size: 20768
+MD5sum: 632f6a5369f9718bf081cbb91eb4d281
+SHA1: bc4761035c966e328823bcd0bb9dff04551f9340
+SHA256: 9166f39b0d329a8c0af55b082e498c67b80a1ce5ae5d8460e044a48d91334132
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -181,16 +181,16 @@ Description: Userspace interface to radeon-specific kernel DRM services -- runti
 
 Package: libdrm-radeon1
 Source: libdrm
-Version: 2.4.134-3
-Architecture: i386
+Version: 2.4.134-4
+Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 84
-Depends: libc6 (>= 2.1.3), libdrm2 (>= 2.4.108)
-Filename: ./libdrm-radeon1_2.4.134-3_i386.deb
-Size: 20696
-MD5sum: d9e2d838060b5bdb32e5c0b462b85365
-SHA1: 48197bab62026342bdcd385e8174dc9fed0a145e
-SHA256: 23ddaa47cf858ba1318a77cebfcc090109b65c4f8cebfee9681a766349028198
+Installed-Size: 89
+Depends: libc6 (>= 2.2.5), libdrm2 (>= 2.4.108)
+Filename: ./libdrm-radeon1_2.4.134-4_amd64.deb
+Size: 20664
+MD5sum: c1cb77046d03295346e4deb77c74269d
+SHA1: 43fba6d8c8280c26e73d01d9b70ea40b414b4250
+SHA256: 124de6f00e72be884577d0d21c48b926e3cf79375ee29f53c06d85aa9fc8e1d8
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -204,54 +204,54 @@ Description: Userspace interface to radeon-specific kernel DRM services -- runti
 
 Package: libdrm-radeon1-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 20
+Depends: libdrm-radeon1 (= 2.4.134-4)
+Filename: ./libdrm-radeon1-dbgsym_2.4.134-4_amd64.deb
+Size: 3572
+MD5sum: 91502fc7d11e38b4d4eba5009921f9c9
+SHA1: 4c11384c30fbf6304fb9747d3f6f9f461a84ece1
+SHA256: 0123afb8db26d48e98440c0596d0f0d87903357de3568d09783a039d51bd3a3b
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libdrm-radeon1
+Build-Ids: 6c971cd6e52243a83d3e93781fdcf18eeb6ebf3b
+
+Package: libdrm-radeon1-dbgsym
+Source: libdrm
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 18
-Depends: libdrm-radeon1 (= 2.4.134-3)
-Filename: ./libdrm-radeon1-dbgsym_2.4.134-3_i386.deb
+Depends: libdrm-radeon1 (= 2.4.134-4)
+Filename: ./libdrm-radeon1-dbgsym_2.4.134-4_i386.deb
 Size: 3648
-MD5sum: afb17b5e6f6da62b5770d47d8b54fd30
-SHA1: 1cd5a55a0dff01e7eb480204f4aa3c78d59290f0
-SHA256: 82de0c17a841867b7610fc05bb93db78747034e74b7c08d2eb4fe73e8b3df3d1
+MD5sum: 01cfaae4f061540192c8887401bcd1ef
+SHA1: 2308c1e1458f2b3ea87c792d0485687c51f99773
+SHA256: eddb7c5760b59d88737c5f3ed781de8142dd866373eee88677c0086f956f8d81
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libdrm-radeon1
 Build-Ids: a3bd1c6491be3feb4e38616bbbe6ef9a4e2c0a3b
 
-Package: libdrm-radeon1-dbgsym
-Source: libdrm
-Version: 2.4.134-3
-Auto-Built-Package: debug-symbols
-Architecture: amd64
-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 22
-Depends: libdrm-radeon1 (= 2.4.134-3)
-Filename: ./libdrm-radeon1-dbgsym_2.4.134-3_amd64.deb
-Size: 3576
-MD5sum: 99f9f784083c289afec54fa60c83957b
-SHA1: b651407995c0353995117b2e8eaf6179b7c89b4a
-SHA256: e87f2f46ae9792c5e84a26f93b0babd718bd527655194051b070f7b6c1fc30b9
-Section: debug
-Priority: optional
-Multi-Arch: same
-Description: debug symbols for libdrm-radeon1
-Build-Ids: 318205bf77cfb77c00fd87418485b46488c8e2c1
-
 Package: libdrm-tests
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 223
-Depends: libdrm2 (= 2.4.134-3), libc6 (>= 2.38), libdrm-amdgpu1 (>= 2.4.77)
-Filename: ./libdrm-tests_2.4.134-3_amd64.deb
-Size: 47256
-MD5sum: 2eae2e35411964c6ca41c53b9f35a716
-SHA1: e13982dbccf0a26943d419d0636f8a25a00c6d1c
-SHA256: 4e07efb82bed78470cd968cf00f1ab6ddaef9a5f8b4d6b8a4a04d035342f8980
+Depends: libdrm2 (= 2.4.134-4), libc6 (>= 2.38), libdrm-amdgpu1 (>= 2.4.77)
+Filename: ./libdrm-tests_2.4.134-4_amd64.deb
+Size: 47224
+MD5sum: 0927696aae2f4003acae0387490b0418
+SHA1: 55770fa83415e5b8302b0cccd071d885ff801957
+SHA256: d4b26c814a0b40fbcb6fb2fa5f147f0d9f37179f561a18a77e1d1dc89f513124
 Section: libs
 Priority: optional
 Homepage: https://freedesktop.org
@@ -266,16 +266,16 @@ Description: Testing tools from the libdrm project
 
 Package: libdrm-tests
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 205
-Depends: libdrm2 (= 2.4.134-3), libc6 (>= 2.38), libdrm-amdgpu1 (>= 2.4.77)
-Filename: ./libdrm-tests_2.4.134-3_i386.deb
-Size: 46520
-MD5sum: 08d8119a6ce56264923ba869f56ff6e8
-SHA1: eafa00bc5f53ea79f6fcd8822a80852f98ac7422
-SHA256: 099f11d64d45242f12055590f6517c591581bb09c6a5d820f7930e8fe3d24b0f
+Depends: libdrm2 (= 2.4.134-4), libc6 (>= 2.38), libdrm-amdgpu1 (>= 2.4.77)
+Filename: ./libdrm-tests_2.4.134-4_i386.deb
+Size: 46580
+MD5sum: 6de9f9cfd25160d1cba2fd2184f6353e
+SHA1: 6e886a68a4f8dff6c7318ab3462ba2597758b0bf
+SHA256: cb3f49d8c2645944b5b25860b6b2925f83127069e8d2df1c6e778675cf91808c
 Section: libs
 Priority: optional
 Homepage: https://freedesktop.org
@@ -290,52 +290,52 @@ Description: Testing tools from the libdrm project
 
 Package: libdrm-tests-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 106
-Depends: libdrm-tests (= 2.4.134-3)
-Filename: ./libdrm-tests-dbgsym_2.4.134-3_amd64.deb
-Size: 9004
-MD5sum: 8f6f8bb1af04c22d7e98387b3438b475
-SHA1: e4e0b917b85c387e90013379fa84caf6f850590b
-SHA256: 32cb7de9b0b79dc30130436bc9376f9a5aafad18e30600d56892223e07e7cac8
+Installed-Size: 104
+Depends: libdrm-tests (= 2.4.134-4)
+Filename: ./libdrm-tests-dbgsym_2.4.134-4_amd64.deb
+Size: 8956
+MD5sum: 9f5f24a4105135e09761b7be8a17a1ff
+SHA1: 952e8986cfec60ce1e4a4deece8bd5663a81a488
+SHA256: 9dd13313abeeb4d7d298c4f85c269c052596fe39235457c7b4fae515584eb886
 Section: debug
 Priority: optional
 Description: debug symbols for libdrm-tests
-Build-Ids: 47f992764579fae4bc990d41ed1aef299f72329c 51ec1fd070ee2510aa591bb9a590c9b70ba3cde8 9811c78a54f0041bfc8334ebddbb5f30f06f929f c7c93228d706860612ac15ce944c90b8de57e124 e7b62f4737946db4940620233568a86e79e8958b f911414f72119c6dced04fbd976241be0a5bb67c
+Build-Ids: 36c72a3875c1947c86b84291bedead03e3e3683a 3af57b59c5aabaf0fb2edaf8a8c58e10fe548ad8 5f5bf396de2f94fda57d370fa117af039e369f3c 8788301fe519f39599164fb69870dc457c87a910 aeaaede61d164724aa16a742f1009679d62ae28e f40af79197d83f06a122b29c6bee65b821ee1eec
 
 Package: libdrm-tests-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 96
-Depends: libdrm-tests (= 2.4.134-3)
-Filename: ./libdrm-tests-dbgsym_2.4.134-3_i386.deb
-Size: 8988
-MD5sum: 5db49e72e2e265886c3d935d662b0067
-SHA1: b8606013229cce9fb8016e16032d50b09dde9442
-SHA256: c81fd7010ab7f8299b5d29d617707c304a44167ff51a53a063d19cb944305f29
+Depends: libdrm-tests (= 2.4.134-4)
+Filename: ./libdrm-tests-dbgsym_2.4.134-4_i386.deb
+Size: 9000
+MD5sum: 6abe9716504c13e9a1664df483617bde
+SHA1: dfda9bdb9e0463111df02b2bf1166ca2a4f2eeb9
+SHA256: e47d0bc8b1f9b93fc617d9736cbe9ee104f2f4193cf5f7137a5194e512083022
 Section: debug
 Priority: optional
 Description: debug symbols for libdrm-tests
-Build-Ids: 1153319bec475dd23d9e90feccc357b4a843b05a 1f2621929cfae542efbb6880efccce48e3d0fbcd 4cd857af68710b1824dcc9333092f70c98789a52 8eb79a49f28d016e63812222f8854c7ba612c6df c883e7ce99ff2e51e69a20a7eea2d0afb436210c e1f0b211059df027eb0999ed5a734e5f4b9e436a
+Build-Ids: 2f6af50684c19d66be5b1807ef5329ac6a7005f0 3f1f3fcae5359f97f34ed2d71ecdd87f172dd432 5cbb602fa916309199b7dbc36559cd488c3ab079 680d4dcf3b46c402c3817aa8fe1c9831ccddf4e2 6d3c68989943493bf97d7287aebeef22bdde3f9e c92bb7ca4a84e7e1eda53d1717d2593064ad5400
 
 Package: libdrm2
 Source: libdrm
-Version: 2.4.134-3
-Architecture: i386
+Version: 2.4.134-4
+Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 118
-Depends: libdrm-common (>= 2.4.134-3), libc6 (>= 2.38)
-Filename: ./libdrm2_2.4.134-3_i386.deb
-Size: 34624
-MD5sum: 31a7552524f929205e8e0fe586896001
-SHA1: 3758bbed86d601f5934bfd9b87b830e8bb47fc0a
-SHA256: 363534e4172beaaa8c62018c7847b0ae620615c557b442423043680bd6ba0798
+Installed-Size: 127
+Depends: libdrm-common (>= 2.4.134-4), libc6 (>= 2.38)
+Filename: ./libdrm2_2.4.134-4_amd64.deb
+Size: 34368
+MD5sum: becf781a849c38ccc25ceccfaf8caba0
+SHA1: bbef0d33181c1b2becb010c73b9c058bb031ce0a
+SHA256: 73bd6d13bac3d45b4d22a295f286c36a4cdff5b0aedf52f9a36008af56ea1619
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -351,16 +351,16 @@ Description: Userspace interface to kernel DRM services -- runtime
 
 Package: libdrm2
 Source: libdrm
-Version: 2.4.134-3
-Architecture: amd64
+Version: 2.4.134-4
+Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 127
-Depends: libdrm-common (>= 2.4.134-3), libc6 (>= 2.38)
-Filename: ./libdrm2_2.4.134-3_amd64.deb
-Size: 34304
-MD5sum: 1dcc110ca752a9f701068a4b6cf3de00
-SHA1: 9417bfba9b306dccad29479eb3672d078982337e
-SHA256: afd5fce07418e536574ae8e6e3bb6050e4daf4c86df33b4b0fee6f3701f91466
+Installed-Size: 118
+Depends: libdrm-common (>= 2.4.134-4), libc6 (>= 2.38)
+Filename: ./libdrm2_2.4.134-4_i386.deb
+Size: 34676
+MD5sum: 01071cac3fac8c120e875d6d7e889dee
+SHA1: 16ed55b7137407be8b3e2ba70234ab4c9bec8ff9
+SHA256: 4be7c718d448aa8973cc4e667561b179de26730328e1a6aa875d9ee828fc8276
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -376,36 +376,36 @@ Description: Userspace interface to kernel DRM services -- runtime
 
 Package: libdrm2-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 31
-Depends: libdrm2 (= 2.4.134-3)
-Filename: ./libdrm2-dbgsym_2.4.134-3_amd64.deb
-Size: 6052
-MD5sum: 445d2beedbab741723a15f5f2e0ff665
-SHA1: 623bfb59acd6b6a6fe2d8d3560b3e55e99c4d626
-SHA256: bc82dfec8920ed554682f087f13584585b00c7603e2f7500e7eb26b43b4bac6f
+Installed-Size: 29
+Depends: libdrm2 (= 2.4.134-4)
+Filename: ./libdrm2-dbgsym_2.4.134-4_amd64.deb
+Size: 6060
+MD5sum: 22a0d57e041160361c7130da93f03772
+SHA1: ac18a8eed1d1ec02b10d0f7ff16eee6a78734712
+SHA256: e810adff4d9149c2699a32bbb54bd573e95b2e3c7d6f9cc64a57f63c41ab807a
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for libdrm2
-Build-Ids: 1881a879534a4969b75b2cb8e055370fb75c48a0
+Build-Ids: 3905906f7ef9052e7b6ccc1b146e9ac9065ce418
 
 Package: libdrm2-dbgsym
 Source: libdrm
-Version: 2.4.134-3
+Version: 2.4.134-4
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 25
-Depends: libdrm2 (= 2.4.134-3)
-Filename: ./libdrm2-dbgsym_2.4.134-3_i386.deb
-Size: 6064
-MD5sum: ecf448d1dc5c4df407eb37d8867fc1cd
-SHA1: 670c3b681f8358125dd498d640775968f5a0d2a6
-SHA256: 1a7b00c37650e61af9ef5da58ae39c6b9195623f18d49ebd65de093f8e394fea
+Depends: libdrm2 (= 2.4.134-4)
+Filename: ./libdrm2-dbgsym_2.4.134-4_i386.deb
+Size: 6060
+MD5sum: abb8377318e576bafb873fcc72799e85
+SHA1: 568039a2b144ef0d42e64bda29b69986bc9cbea8
+SHA256: 8e105cbdbf10fcc5eb19b4eb58819fefab211df6560a488e51c4a058588e74c1
 Section: debug
 Priority: optional
 Multi-Arch: same
