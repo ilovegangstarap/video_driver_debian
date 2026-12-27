@@ -89,10 +89,10 @@ Architecture: all
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 41
 Filename: ./libdrm-common_2.4.134-4_all.deb
-Size: 7904
-MD5sum: 59fb7dc1b4d0ba97ee4fd91574941c0a
-SHA1: 130cd25f37b6b0b7969e8929d60d4f2ee164668f
-SHA256: 8a19d831629682c3f08cbbf4e34b416cfc75b95aa889fd0ad0135c0e5dd1bdd8
+Size: 7952
+MD5sum: 6b21130719784fd4fa379452e84cff14
+SHA1: 8c85761dfb36c1e80c0364ef9cdb246543f2ea95
+SHA256: 02ece6af19e3fec28aa9c9d3005374e8cdd3b893401c31dcefc1f8de402946b4
 Section: libs
 Priority: optional
 Multi-Arch: foreign
@@ -114,10 +114,10 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 980
 Depends: libdrm2 (= 2.4.134-4), libdrm-radeon1 (= 2.4.134-4), libdrm-amdgpu1 (= 2.4.134-4), libpciaccess-dev
 Filename: ./libdrm-dev_2.4.134-4_amd64.deb
-Size: 204092
-MD5sum: be23e5ad5a76e79a55ebc5a994e7f7e7
-SHA1: f2dc6bbbaaa0f88e7bba3e710658882a0e8eb454
-SHA256: 3a63f01f2822113a627c963ce22f958884694b384aaf39ef50e79178c002d8ff
+Size: 204164
+MD5sum: 91055cfa4d7723f987a608ca847bcbb3
+SHA1: 159888e138992911197563fd4d081caf752ec912
+SHA256: cf76e4e36bb40d80d905fdefda03686d81700b9958e44893e6342ec8932c6f2c
 Section: libdevel
 Priority: optional
 Multi-Arch: same
